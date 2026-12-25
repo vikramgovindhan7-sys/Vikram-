@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikram G | Explore</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080f1e;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  padding: 35px 15px;
+  text-align: center;
+  background: #050914;
+  border-bottom: 2px solid #00e5ff;
+}
+
+header h1 {
+  color: #00e5ff;
+  font-size: 34px;
+  letter-spacing: 3px;
+}
+
+header p {
+  margin-top: 10px;
+  color: #bbb;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.container h2 {
+  color: #00e5ff;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.intro {
+  color: #bbb;
+  margin-bottom: 35px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.menu a {
+  display: block;
+  padding: 30px 10px;
+  background: #14243c;
+  border: 2px solid #087eff;
+  border-radius: 16px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 0 15px #087eff40;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: #087eff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #00e5ff;
+}
+
+.menu span {
+  display: block;
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.section {
+  display: none;
+  margin-top: 30px;
+  padding: 25px;
+  background: #14243c;
+  border: 1px solid #00e5ff;
+  border-radius: 15px;
+}
+
+.section:target {
+  display: block;
+}
+
+.section h2 {
+  color: #00e5ff;
+  margin-bottom: 15px;
+}
+
+.section p {
+  line-height: 2;
+  color: #ddd;
+}
+
+.back, .home {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 12px 25px;
+  background: #087eff;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.home {
+  background: transparent;
+  border: 1px solid #00e5ff;
+  color: #00e5ff;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #050914;
+  color: #aaa;
+  margin-top: 35px;
+}
+
+@media(max-width: 400px) {
+  .menu {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>VIKRAM.G</h1>
+  <p>Welcome To My Personal Website</p>
+</header>
+
+<main class="container">
+
+  <h2>EXPLORE MORE</h2>
+  <p class="intro">Discover My World ✨</p>
+
+  <div class="menu">
+  <a href="about.html" class="card">
+    <div>👤</div>
+    <h2>About Me</h2>
+</a>
+
+ <a href="skill.html" class="card">
+    <div class="icon">💻</div>
+    <h2>My Skills</h2>
+</a>
+
+ <a href="project.html" class="card">
+    <div class="icon">🚀</div>
+    <h2>My Projects</h2>
+</a>
+
+
+    <a href="contact.html" class="card">
+    <div class="icon">📩</div>
+    <h2>Contact Me</h2>
+</a>
+  </div>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>Hello! I'm Vikram G.</p>
+    <p>Welcome to my personal portfolio.</p>
+    <a href="#" class="back">Back</a>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <p>HTML</p>
+    <p>CSS</p>
+    <p>Web Designing</p>
+    <a href="#" class="back">Back</a>
+  </section>
+
+<a href="project.html" style="text-decoration:none;">
+    <div class="card">
+        <div class="icon">🚀</div>
+        <h2>My Projects</h2>
+    </div>
+
+  <a href="index.html" class="home">🏠 Back to Home</a>
+
+</main>
+
+<footer>
+  © 2026 VIKRAM.G | All Rights Reserved
+</footer>
+
+</body>
+</html>
